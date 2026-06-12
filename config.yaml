@@ -1,0 +1,51 @@
+# RuleRedTeam 配置
+# 对抗 case 生成策略配置
+
+llm:
+  model_name: "gpt-4o"
+  temperature: 0.8
+  max_tokens: 2048
+  api_base: "https://api.openai.com/v1"
+
+casegen:
+  # 生成规模
+  min_cases: 30
+  max_cases: 100
+  # 策略权重（多策略组合）
+  strategies:
+    medication: 0.35
+    vitals: 0.20
+    diagnostic: 0.20
+    multi_condition: 0.25
+  # 沙盒资源限制
+  sandbox:
+    max_execution_time: 30  # 秒/case
+    memory_limit_mb: 512
+    max_loop_count: 1000
+
+# 禁忌规则库
+filter:
+  contraindications_path: "src/casegen/contraindications.json"
+  strictness: "medium"  # low / medium / high
+
+# 报告
+report:
+  output_dir: "reports"
+  html_template: "src/report/templates/report.html"
+  include_charts: true
+
+# 缓存
+cache:
+  enabled: true
+  db_path: "case_cache.db"
+
+# API
+api:
+  host: "0.0.0.0"
+  port: 8000
+  api_key_required: false
+
+# WebSocket
+websocket:
+  enabled: true
+  heartbeat_interval: 30

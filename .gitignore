@@ -1,0 +1,48 @@
+# Environment
+.env
+.venv/
+.venv
+venv/
+venv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.nuxt/
+.next/
+*.log
+
+# Project specific
+logs/
+tmp/
+temp/
+.cache/
+data/
+reports/
+case_cache.db
+benchmark_results.json
+
+# Score / Round metadata (not project)
+score.json
+
+# OS
+.DS_Store
+Thumbs.db

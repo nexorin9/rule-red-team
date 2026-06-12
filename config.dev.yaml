@@ -1,0 +1,14 @@
+# dev 环境配置
+llm:
+  temperature: 0.9
+  max_tokens: 4096
+
+casegen:
+  min_cases: 10
+  max_cases: 30
+
+cache:
+  enabled: true
+
+api:
+  api_key_required: false

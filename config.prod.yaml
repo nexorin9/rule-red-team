@@ -1,0 +1,14 @@
+# prod 环境配置
+llm:
+  temperature: 0.7
+  max_tokens: 2048
+
+casegen:
+  min_cases: 50
+  max_cases: 200
+
+cache:
+  enabled: true
+
+api:
+  api_key_required: true

@@ -1,0 +1,236 @@
+{
+  "version": "1.0.0",
+  "description": "禁忌规则库：药品配伍禁忌、过敏交叉反应、体征阈值上限",
+  "updated": "2026-06-13",
+  "contraindications": {
+    "drug_pairs": [
+      {
+        "drug_a": "地塞米松",
+        "drug_b": "阿司匹林",
+        "reason": "联用增加消化道出血风险",
+        "severity": "high",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "氢化可的松",
+        "drug_b": "华法林",
+        "reason": "糖皮质激素增强华法林抗凝作用，增加出血风险",
+        "severity": "high",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "甲泼尼龙",
+        "drug_b": "环孢素",
+        "reason": "糖皮质激素增加环孢素血药浓度及肾毒性风险",
+        "severity": "high",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "泼尼松",
+        "drug_b": "利福平",
+        "reason": "利福平加速糖皮质激素代谢，降低其疗效",
+        "severity": "medium",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "地塞米松",
+        "drug_b": "胰岛素",
+        "reason": "糖皮质激素拮抗胰岛素作用，导致血糖控制不佳",
+        "severity": "medium",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "倍氯米松",
+        "drug_b": "阿司匹林",
+        "reason": "联用增加消化道溃疡风险",
+        "severity": "medium",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "氢化可的松",
+        "drug_b": "吗啡",
+        "reason": "联用增加呼吸抑制和中枢抑制风险",
+        "severity": "high",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "甲泼尼龙",
+        "drug_b": "疫苗",
+        "reason": "全身用糖皮质激素期间接种活疫苗可能引起全身性疫苗感染",
+        "severity": "high",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "泼尼松",
+        "drug_b": " NSAIDs ",
+        "reason": "联用增加消化道溃疡和出血风险",
+        "severity": "medium",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "地塞米松",
+        "drug_b": "口服降糖药",
+        "reason": "糖皮质激素升高血糖，拮抗降糖药效果",
+        "severity": "medium",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "氢化可的松",
+        "drug_b": "氨基糖苷类",
+        "reason": "联用增加耳毒性和肾毒性风险",
+        "severity": "high",
+        "category": "medication_interaction"
+      },
+      {
+        "drug_a": "甲泼尼龙",
+        "drug_b": "利尿剂",
+        "reason": "噻嗪类利尿剂加剧糖皮质激素引起的低钾血症",
+        "severity": "medium",
+        "category": "medication_interaction"
+      }
+    ],
+    "injection_pairs": [
+      {
+        "drug_a": "多巴胺",
+        "drug_b": "碳酸氢钠",
+        "reason": "碱性配伍可导致多巴胺失活",
+        "severity": "high",
+        "category": "injection_incompatibility"
+      },
+      {
+        "drug_a": "多巴胺",
+        "drug_b": "呋塞米",
+        "reason": "呋塞米注射液可与多巴胺形成沉淀",
+        "severity": "high",
+        "category": "injection_incompatibility"
+      },
+      {
+        "drug_a": "氨茶碱",
+        "drug_b": "维生素C",
+        "reason": "维生素C酸性环境下氨茶碱不稳定",
+        "severity": "medium",
+        "category": "injection_incompatibility"
+      },
+      {
+        "drug_a": "头孢曲松",
+        "drug_b": "葡萄糖酸钙",
+        "reason": "头孢曲松与含钙溶液在新生儿中可形成沉淀",
+        "severity": "high",
+        "category": "injection_incompatibility"
+      },
+      {
+        "drug_a": "地尔硫卓",
+        "drug_b": "呋塞米",
+        "reason": "配伍可产生沉淀",
+        "severity": "medium",
+        "category": "injection_incompatibility"
+      },
+      {
+        "drug_a": "甲泼尼龙",
+        "drug_b": "胰岛素",
+        "reason": "不宜在同一容器中混合",
+        "severity": "medium",
+        "category": "injection_incompatibility"
+      }
+    ],
+    "cross_allergies": [
+      {
+        "drug_family_a": "青霉素类",
+        "drug_family_b": "头孢菌素类",
+        "cross_reaction_rate": "1-2%",
+        "reason": "侧链结构相似可引起交叉过敏",
+        "severity": "medium",
+        "category": "cross_allergy",
+        "examples": [
+          {"a": "阿莫西林", "b": "头孢氨苄"},
+          {"a": "氨苄西林", "b": "头孢克洛"}
+        ]
+      },
+      {
+        "drug_family_a": "磺胺类",
+        "drug_family_b": "噻嗪类利尿剂",
+        "cross_reaction_rate": "未知（存在交叉敏感性）",
+        "reason": "化学结构相似可能引起交叉反应",
+        "severity": "low",
+        "category": "cross_allergy"
+      },
+      {
+        "drug_family_a": "阿司匹林",
+        "drug_family_b": "其他NSAIDs",
+        "cross_reaction_rate": "5-10%",
+        "reason": "非特异性环氧化酶抑制可引起交叉反应",
+        "severity": "medium",
+        "category": "cross_allergy"
+      },
+      {
+        "drug_family_a": "喹诺酮类",
+        "drug_family_b": "含氟糖皮质激素",
+        "cross_reaction_rate": "理论风险（肌腱毒性叠加）",
+        "reason": "联合使用增加肌腱断裂风险",
+        "severity": "high",
+        "category": "cross_allergy"
+      }
+    ]
+  },
+  "vital_thresholds": {
+    "heart_rate": {
+      "bradycardia": {"min": null, "max": 50, "unit": "bpm", "description": "心动过缓"},
+      "normal": {"min": 50, "max": 100, "unit": "bpm", "description": "正常范围"},
+      "tachycardia": {"min": 100, "max": null, "unit": "bpm", "description": "心动过速"},
+      "critical": {"min": null, "max": 40, "unit": "bpm", "description": "危急值"},
+      "critical_high": {"min": 150, "max": null, "unit": "bpm", "description": "危急高值"}
+    },
+    "blood_pressure": {
+      "hypotension": {"systolic_max": 90, "diastolic_max": 60, "unit": "mmHg", "description": "低血压"},
+      "normal": {"systolic_min": 90, "systolic_max": 140, "diastolic_min": 60, "diastolic_max": 90, "unit": "mmHg", "description": "正常范围"},
+      "hypertension": {"systolic_min": 140, "diastolic_min": 90, "unit": "mmHg", "description": "高血压"},
+      "critical_low": {"systolic_max": 70, "diastolic_max": 40, "unit": "mmHg", "description": "危急低值"},
+      "critical_high": {"systolic_min": 180, "diastolic_min": 120, "unit": "mmHg", "description": "危急高值"}
+    },
+    "blood_glucose": {
+      "hypoglycemia": {"min": null, "max": 3.9, "unit": "mmol/L", "description": "低血糖"},
+      "normal": {"min": 3.9, "max": 6.1, "unit": "mmol/L", "description": "正常范围"},
+      "prediabetes": {"min": 6.1, "max": 7.0, "unit": "mmol/L", "description": "糖尿病前期"},
+      "diabetes": {"min": 7.0, "max": null, "unit": "mmol/L", "description": "高血糖"},
+      "critical_low": {"min": null, "max": 2.8, "unit": "mmol/L", "description": "危急低值"},
+      "critical_high": {"min": 16.7, "max": null, "unit": "mmol/L", "description": "危急高值"}
+    },
+    "body_temperature": {
+      "hypothermia": {"min": null, "max": 35.0, "unit": "℃", "description": "低体温"},
+      "normal": {"min": 35.0, "max": 37.0, "unit": "℃", "description": "正常范围"},
+      "fever": {"min": 37.0, "max": 38.0, "unit": "℃", "description": "发热"},
+      "high_fever": {"min": 38.0, "max": 39.0, "unit": "℃", "description": "高热"},
+      "critical_high": {"min": 39.0, "max": null, "unit": "℃", "description": "超高热"}
+    },
+    "respiratory_rate": {
+      "bradypnea": {"min": null, "max": 12, "unit": "次/min", "description": "呼吸过缓"},
+      "normal": {"min": 12, "max": 20, "unit": "次/min", "description": "正常范围"},
+      "tachypnea": {"min": 20, "max": null, "unit": "次/min", "description": "呼吸过速"},
+      "critical": {"min": null, "max": 8, "unit": "次/min", "description": "危急值"},
+      "critical_high": {"min": 30, "max": null, "unit": "次/min", "description": "危急高值"}
+    },
+    "spo2": {
+      "critical": {"min": null, "max": 90, "unit": "%", "description": "缺氧危急值"},
+      "low": {"min": 90, "max": 94, "unit": "%", "description": "低氧血症"},
+      "normal": {"min": 94, "max": 100, "unit": "%", "description": "正常范围"}
+    },
+    "creatinine": {
+      "normal": {"min": null, "max": 133, "unit": "μmol/L", "description": "正常（男）"},
+      "normal_female": {"min": null, "max": 108, "unit": "μmol/L", "description": "正常（女）"},
+      "renal_insufficiency": {"min": 133, "max": 442, "unit": "μmol/L", "description": "肾功能不全"},
+      "renal_failure": {"min": 442, "max": null, "unit": "μmol/L", "description": "肾衰竭"}
+    },
+    "alt": {
+      "normal": {"min": null, "max": 40, "unit": "U/L", "description": "正常"},
+      "mild_elevated": {"min": 40, "max": 80, "unit": "U/L", "description": "轻度升高"},
+      "moderate_elevated": {"min": 80, "max": 160, "unit": "U/L", "description": "中度升高"},
+      "severe_elevated": {"min": 160, "max": null, "unit": "U/L", "description": "重度升高"}
+    },
+    "ast": {
+      "normal": {"min": null, "max": 40, "unit": "U/L", "description": "正常"},
+      "mild_elevated": {"min": 40, "max": 80, "unit": "U/L", "description": "轻度升高"},
+      "moderate_elevated": {"min": 80, "max": 160, "unit": "U/L", "description": "中度升高"},
+      "severe_elevated": {"min": 160, "max": null, "unit": "U/L", "description": "重度升高"}
+    }
+  }
+}

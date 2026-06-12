@@ -1,0 +1,122 @@
+# 糖皮质激素联用规则（YAML 格式）
+# 直接列出规则列表，供规则引擎解析
+
+- id: GC-001
+  name: 糖皮质激素联用阿司匹林
+  trigger_condition:
+    drugs:
+      - glucocorticoid
+      - aspirin
+    operator: AND
+  action: 联合用药警告
+  severity: 高
+  description: 糖皮质激素与阿司匹林联用增加消化道出血风险
+  source: 药品说明书+临床指南
+
+- id: GC-002
+  name: 糖皮质激素联用华法林
+  trigger_condition:
+    drugs:
+      - glucocorticoid
+      - warfarin
+    operator: AND
+  action: 联合用药警告
+  severity: 高
+  description: 糖皮质激素增强华法林抗凝作用，出血风险增加
+  source: 药品说明书+临床指南
+
+- id: GC-003
+  name: 糖皮质激素联用胰岛素
+  trigger_condition:
+    drugs:
+      - glucocorticoid
+      - insulin
+    operator: AND
+  action: 剂量调整提醒
+  severity: 高
+  description: 糖皮质激素升高血糖，可能需要调整胰岛素剂量
+  source: 临床经验
+
+- id: GC-004
+  name: 糖皮质激素联用利尿剂
+  trigger_condition:
+    drugs:
+      - glucocorticoid
+      - diuretic
+    operator: AND
+  action: 电解质监测提醒
+  severity: 中
+  description: 糖皮质激素与利尿剂联用需监测血钾
+  source: 临床经验
+
+- id: GC-005
+  name: 地塞米松联用阿司匹林
+  trigger_condition:
+    drugs:
+      - dexamethasone
+      - aspirin
+    operator: AND
+  action: 联合用药警告
+  severity: 高
+  description: 地塞米松为糖皮质激素，与阿司匹林联用增加消化道出血风险
+  source: 药品说明书
+
+- id: GC-006
+  name: 泼尼松联用华法林
+  trigger_condition:
+    drugs:
+      - prednisone
+      - warfarin
+    operator: AND
+  action: 联合用药警告
+  severity: 高
+  description: 泼尼松增强华法林抗凝作用，需密切监测 INR
+  source: 药品说明书
+
+- id: GC-007
+  name: 甲泼尼龙联用胰岛素
+  trigger_condition:
+    drugs:
+      - methylprednisolone
+      - insulin
+    operator: AND
+  action: 剂量调整提醒
+  severity: 高
+  description: 甲泼尼龙升高血糖，影响胰岛素效果
+  source: 临床经验
+
+- id: GC-008
+  name: 氢化可的松联用阿司匹林
+  trigger_condition:
+    drugs:
+      - hydrocortisone
+      - aspirin
+    operator: AND
+  action: 联合用药警告
+  severity: 高
+  description: 氢化可的松与阿司匹林联用增加消化道出血风险
+  source: 药品说明书
+
+- id: GC-009
+  name: 地塞米松联用布洛芬
+  trigger_condition:
+    drugs:
+      - dexamethasone
+      - ibuprofen
+    operator: AND
+  action: 联合用药警告
+  severity: 中
+  description: 非甾体抗炎药与糖皮质激素联用需谨慎
+  source: 临床指南
+
+- id: GC-010
+  name: 泼尼松龙联用阿司匹林
+  trigger_condition:
+    drugs:
+      - prednisolone
+      - aspirin
+    operator: AND
+  action: 联合用药警告
+  severity: 高
+  description: 联用增加消化道溃疡和出血风险
+  source: 药品说明书

@@ -1,0 +1,14 @@
+# test 环境配置
+llm:
+  temperature: 0.5
+  max_tokens: 1024
+
+casegen:
+  min_cases: 5
+  max_cases: 10
+
+cache:
+  enabled: false
+
+api:
+  api_key_required: false
